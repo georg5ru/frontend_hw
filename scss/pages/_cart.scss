@@ -99,7 +99,7 @@
 .cart-items-box {
   padding: 0;
   border: none;
-  background: rgba(255, 255, 255, .16);
+  background: #f5f4f3;
 }
 
 .cart-table-header {
@@ -121,7 +121,7 @@
   align-items: center;
   padding: 24px 18px 18px;
   border-bottom: 1px solid $border-soft;
-  background: rgba(255, 255, 255, .08);
+  background: transparent;
 
   &__image-link {
     display: block;
@@ -171,14 +171,20 @@
   }
 
   &__button {
-    padding: 8px 20px;
-    border: 1px solid rgba(17, 17, 17, .2);
-    border-radius: 20px;
+    padding: 2px 0;
+    border: 0;
+    border-radius: 0;
     background: transparent;
-    color: #444;
+    color: #111;
     font: inherit;
     font-size: 14px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
     cursor: pointer;
+
+    &:hover {
+      box-shadow: none;
+    }
   }
 
   &__quantity {
@@ -230,14 +236,15 @@
 .cart-summary {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  padding: 18px 18px 20px;
+  gap: 22px;
+  padding: 38px 44px 44px;
   border: none;
-  background: rgba(255, 255, 255, .18);
+  background: #e8e7e5;
 
   &__title {
-    margin: 0 0 4px;
-    font-size: 22px;
+    margin: 0 0 20px;
+    text-align: center;
+    font-size: 30px;
     font-weight: 600;
   }
 
@@ -247,18 +254,16 @@
     gap: 8px;
 
     label {
-      color: $text-muted;
-      font-size: 12px;
-      letter-spacing: .02em;
-      text-transform: uppercase;
+      display: none;
     }
 
     input {
-      min-height: 42px;
-      padding: 0 12px;
-      border: 1px solid rgba(17, 17, 17, .18);
-      border-radius: 12px;
-      background: $bg-white;
+      min-height: 48px;
+      padding: 0;
+      border: 0;
+      border-bottom: 1px solid rgba(17, 17, 17, .45);
+      border-radius: 0;
+      background: transparent;
       font: inherit;
     }
   }
@@ -268,9 +273,10 @@
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    margin-top: 6px;
-    padding-top: 8px;
-    border-top: 1px solid $border-soft;
+    justify-content: center;
+    margin-top: 22px;
+    padding-top: 0;
+    border-top: 0;
     font-size: 18px;
 
     strong {
@@ -281,7 +287,9 @@
 }
 
 .cart-submit-button {
-  min-height: 46px;
+  width: 220px;
+  min-height: 44px;
+  align-self: center;
   background: #f0efee;
   color: #141414;
   font-weight: 500;
@@ -350,6 +358,8 @@
   .cart-hero__search { order: 3; width: 100%; }
   .cart-hero__navigation { gap: 14px; }
   .cart-hero__title { margin-top: 24px; font-size: 44px; }
+  .cart-hero__search { display: none; }
+  .cart-hero__title { text-align: center; }
 
   .cart-main {
     padding-top: 20px;
